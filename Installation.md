@@ -31,6 +31,8 @@ $ cd ./src-tauri/target/release/bundle/nsis
 ```
 And then just double click on the installer
 
+## Installer guide
+
 ### MSI Installer image guide
 ![image](https://github.com/sikelio/sikontrol/assets/40485515/12651577-64d9-48b8-b730-a585bff001c4)
 ![image](https://github.com/sikelio/sikontrol/assets/40485515/1ec26841-a726-4ab6-a26b-2f4f136bf0ca)

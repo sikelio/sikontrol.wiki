@@ -21,6 +21,7 @@ $ yarn tauri build
 ```
 
 Go to the output directory, you have the between a `.exe` or `.msi` installer, chose the one you feel comfortable with.
+By default the `.msi` installer will install the app in `Program Files` on the other side the `.exe` installer will install it in `%localappdata%`
 ```shell
 # MSI installer
 $ cd ./src-tauri/target/release/bundle/msi

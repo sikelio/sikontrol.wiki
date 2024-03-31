@@ -15,6 +15,17 @@ Install the NPM dependencies
 $ yarn install
 ```
 
+### Development mode
+Run the following command to run the app in development mode
+```shell
+$ yarn tauri dev
+```
+
+Now when making any changes, it will refresh the app.
+* When changing rust code the app will recompile and then restart.
+* When changing web code (Typescript, CSS or HTML) it will simply do a refresh without restarting
+
+### Prod mode
 Build the project and wait of the success message (it can take some time depending on your computer)
 ```shell
 $ yarn tauri build

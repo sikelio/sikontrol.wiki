@@ -7,3 +7,7 @@ When starting for the first name the app, you'll see the following view
 Before starting you will have to setup a `port` to use and a `token` for the Socket IO instance. To do this click on the `Settings` button and fill in the inputs. After that just click on the `Save` button.
 
 ![image](https://github.com/sikelio/sikontrol/assets/40485515/2410ce02-8ed2-46f1-986a-64d25fb0a90c)
+
+After you have applied the settings you can return to the home view by clicking on the `App` button. And just click on the `Start` button.
+
+*If your machine doesn't have an IP address you cannot start the Socket IO instance.*

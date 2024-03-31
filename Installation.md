@@ -1,4 +1,4 @@
-## With installer from release page
+## From release page
 
 Coming soon
 

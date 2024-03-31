@@ -41,4 +41,4 @@ When a clients connects to your instance he automatically receive two events.
   * `pid`: Process ID of the session
   * `name`: Display name of the session
   * `volume`: Current volume level of the session
-* `main_volume_value`: 
+* `main_volume_value`: The current volume level of the main volume
